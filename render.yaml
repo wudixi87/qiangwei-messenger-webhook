@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: qiangwei-messenger-webhook
+    runtime: python
+    buildCommand: ""
+    startCommand: python3 server.py
+    envVars:
+      - key: VERIFY_TOKEN
+        value: qiangwei-test-2026
